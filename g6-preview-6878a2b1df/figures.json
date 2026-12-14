@@ -1,0 +1,504 @@
+{
+ "pr": [
+  {
+   "var": "pr",
+   "kind": "timeseries",
+   "stem": "pr_timeseries"
+  },
+  {
+   "var": "pr",
+   "kind": "map_ann",
+   "stem": "pr_map_ann"
+  },
+  {
+   "var": "pr",
+   "kind": "map_DJF",
+   "stem": "pr_map_DJF"
+  },
+  {
+   "var": "pr",
+   "kind": "map_JJA",
+   "stem": "pr_map_JJA"
+  }
+ ],
+ "tas": [
+  {
+   "var": "tas",
+   "kind": "timeseries",
+   "stem": "tas_timeseries"
+  },
+  {
+   "var": "tas",
+   "kind": "map_ann",
+   "stem": "tas_map_ann"
+  },
+  {
+   "var": "tas",
+   "kind": "map_DJF",
+   "stem": "tas_map_DJF"
+  },
+  {
+   "var": "tas",
+   "kind": "map_JJA",
+   "stem": "tas_map_JJA"
+  }
+ ],
+ "ta": [
+  {
+   "var": "ta",
+   "kind": "timeseries",
+   "stem": "ta_L14_timeseries",
+   "level": "850 hPa"
+  },
+  {
+   "var": "ta",
+   "kind": "timeseries",
+   "stem": "ta_L3_timeseries",
+   "level": "50 hPa"
+  },
+  {
+   "var": "ta",
+   "kind": "zonal",
+   "stem": "ta_zonal_ann"
+  }
+ ],
+ "aer_ext_class": [
+  {
+   "var": "aer_ext_class",
+   "kind": "timeseries",
+   "stem": "aer_ext_class_L10_timeseries",
+   "level": "1.0 km"
+  },
+  {
+   "var": "aer_ext_class",
+   "kind": "zonal",
+   "stem": "aer_ext_class_zonal_ann"
+  }
+ ],
+ "clt": [
+  {
+   "var": "clt",
+   "kind": "timeseries",
+   "stem": "clt_timeseries"
+  },
+  {
+   "var": "clt",
+   "kind": "map_ann",
+   "stem": "clt_map_ann"
+  }
+ ],
+ "clt_calipso": [
+  {
+   "var": "clt_calipso",
+   "kind": "timeseries",
+   "stem": "clt_calipso_timeseries"
+  },
+  {
+   "var": "clt_calipso",
+   "kind": "map_ann",
+   "stem": "clt_calipso_map_ann"
+  }
+ ],
+ "emiisop": [
+  {
+   "var": "emiisop",
+   "kind": "timeseries",
+   "stem": "emiisop_timeseries"
+  },
+  {
+   "var": "emiisop",
+   "kind": "map_ann",
+   "stem": "emiisop_map_ann"
+  }
+ ],
+ "emiterp": [
+  {
+   "var": "emiterp",
+   "kind": "timeseries",
+   "stem": "emiterp_timeseries"
+  },
+  {
+   "var": "emiterp",
+   "kind": "map_ann",
+   "stem": "emiterp_map_ann"
+  }
+ ],
+ "evap": [
+  {
+   "var": "evap",
+   "kind": "timeseries",
+   "stem": "evap_timeseries"
+  },
+  {
+   "var": "evap",
+   "kind": "map_ann",
+   "stem": "evap_map_ann"
+  }
+ ],
+ "hurs": [
+  {
+   "var": "hurs",
+   "kind": "timeseries",
+   "stem": "hurs_timeseries"
+  },
+  {
+   "var": "hurs",
+   "kind": "map_ann",
+   "stem": "hurs_map_ann"
+  }
+ ],
+ "huss": [
+  {
+   "var": "huss",
+   "kind": "timeseries",
+   "stem": "huss_timeseries"
+  },
+  {
+   "var": "huss",
+   "kind": "map_ann",
+   "stem": "huss_map_ann"
+  }
+ ],
+ "o3": [
+  {
+   "var": "o3",
+   "kind": "timeseries",
+   "stem": "o3_L59_timeseries",
+   "level": "25.2 km"
+  },
+  {
+   "var": "o3",
+   "kind": "timeseries",
+   "stem": "o3_L10_timeseries",
+   "level": "1.0 km"
+  }
+ ],
+ "od_acc": [
+  {
+   "var": "od_acc",
+   "kind": "timeseries",
+   "stem": "od_acc_timeseries"
+  },
+  {
+   "var": "od_acc",
+   "kind": "map_ann",
+   "stem": "od_acc_map_ann"
+  }
+ ],
+ "od_ait": [
+  {
+   "var": "od_ait",
+   "kind": "timeseries",
+   "stem": "od_ait_timeseries"
+  },
+  {
+   "var": "od_ait",
+   "kind": "map_ann",
+   "stem": "od_ait_map_ann"
+  }
+ ],
+ "od_ait_insol": [
+  {
+   "var": "od_ait_insol",
+   "kind": "timeseries",
+   "stem": "od_ait_insol_timeseries"
+  },
+  {
+   "var": "od_ait_insol",
+   "kind": "map_ann",
+   "stem": "od_ait_insol_map_ann"
+  }
+ ],
+ "od_coarse": [
+  {
+   "var": "od_coarse",
+   "kind": "timeseries",
+   "stem": "od_coarse_timeseries"
+  }
+ ],
+ "od_dust": [
+  {
+   "var": "od_dust",
+   "kind": "timeseries",
+   "stem": "od_dust_timeseries"
+  },
+  {
+   "var": "od_dust",
+   "kind": "map_ann",
+   "stem": "od_dust_map_ann"
+  }
+ ],
+ "olr": [
+  {
+   "var": "olr",
+   "kind": "timeseries",
+   "stem": "olr_timeseries"
+  },
+  {
+   "var": "olr",
+   "kind": "map_ann",
+   "stem": "olr_map_ann"
+  }
+ ],
+ "olr_cs": [
+  {
+   "var": "olr_cs",
+   "kind": "timeseries",
+   "stem": "olr_cs_timeseries"
+  },
+  {
+   "var": "olr_cs",
+   "kind": "map_ann",
+   "stem": "olr_cs_map_ann"
+  }
+ ],
+ "ps": [
+  {
+   "var": "ps",
+   "kind": "timeseries",
+   "stem": "ps_timeseries"
+  },
+  {
+   "var": "ps",
+   "kind": "map_ann",
+   "stem": "ps_map_ann"
+  }
+ ],
+ "psl": [
+  {
+   "var": "psl",
+   "kind": "timeseries",
+   "stem": "psl_timeseries"
+  },
+  {
+   "var": "psl",
+   "kind": "map_ann",
+   "stem": "psl_map_ann"
+  }
+ ],
+ "ptp": [
+  {
+   "var": "ptp",
+   "kind": "timeseries",
+   "stem": "ptp_timeseries"
+  },
+  {
+   "var": "ptp",
+   "kind": "map_ann",
+   "stem": "ptp_map_ann"
+  }
+ ],
+ "rlds": [
+  {
+   "var": "rlds",
+   "kind": "timeseries",
+   "stem": "rlds_timeseries"
+  }
+ ],
+ "rsds": [
+  {
+   "var": "rsds",
+   "kind": "timeseries",
+   "stem": "rsds_timeseries"
+  }
+ ],
+ "siconca": [
+  {
+   "var": "siconca",
+   "kind": "timeseries",
+   "stem": "siconca_timeseries"
+  },
+  {
+   "var": "siconca",
+   "kind": "polar_ann",
+   "stem": "siconca_polar_ann"
+  }
+ ],
+ "sst": [
+  {
+   "var": "sst",
+   "kind": "timeseries",
+   "stem": "sst_timeseries"
+  },
+  {
+   "var": "sst",
+   "kind": "map_ann",
+   "stem": "sst_map_ann"
+  }
+ ],
+ "strataod1": [
+  {
+   "var": "strataod1",
+   "kind": "timeseries",
+   "stem": "strataod1_timeseries"
+  },
+  {
+   "var": "strataod1",
+   "kind": "map_ann",
+   "stem": "strataod1_map_ann"
+  }
+ ],
+ "strataod2": [
+  {
+   "var": "strataod2",
+   "kind": "timeseries",
+   "stem": "strataod2_timeseries"
+  },
+  {
+   "var": "strataod2",
+   "kind": "map_ann",
+   "stem": "strataod2_map_ann"
+  }
+ ],
+ "strataod3": [
+  {
+   "var": "strataod3",
+   "kind": "timeseries",
+   "stem": "strataod3_timeseries"
+  },
+  {
+   "var": "strataod3",
+   "kind": "map_ann",
+   "stem": "strataod3_map_ann"
+  }
+ ],
+ "strataod4": [
+  {
+   "var": "strataod4",
+   "kind": "timeseries",
+   "stem": "strataod4_timeseries"
+  },
+  {
+   "var": "strataod4",
+   "kind": "map_ann",
+   "stem": "strataod4_map_ann"
+  }
+ ],
+ "sw_dn_surf_cs": [
+  {
+   "var": "sw_dn_surf_cs",
+   "kind": "timeseries",
+   "stem": "sw_dn_surf_cs_timeseries"
+  },
+  {
+   "var": "sw_dn_surf_cs",
+   "kind": "map_ann",
+   "stem": "sw_dn_surf_cs_map_ann"
+  }
+ ],
+ "sw_dnnet_surf": [
+  {
+   "var": "sw_dnnet_surf",
+   "kind": "timeseries",
+   "stem": "sw_dnnet_surf_timeseries"
+  },
+  {
+   "var": "sw_dnnet_surf",
+   "kind": "map_ann",
+   "stem": "sw_dnnet_surf_map_ann"
+  }
+ ],
+ "sw_up_surf_cs": [
+  {
+   "var": "sw_up_surf_cs",
+   "kind": "timeseries",
+   "stem": "sw_up_surf_cs_timeseries"
+  },
+  {
+   "var": "sw_up_surf_cs",
+   "kind": "map_ann",
+   "stem": "sw_up_surf_cs_map_ann"
+  }
+ ],
+ "sw_up_toa": [
+  {
+   "var": "sw_up_toa",
+   "kind": "timeseries",
+   "stem": "sw_up_toa_timeseries"
+  },
+  {
+   "var": "sw_up_toa",
+   "kind": "map_ann",
+   "stem": "sw_up_toa_map_ann"
+  }
+ ],
+ "sw_up_toa_cs": [
+  {
+   "var": "sw_up_toa_cs",
+   "kind": "timeseries",
+   "stem": "sw_up_toa_cs_timeseries"
+  },
+  {
+   "var": "sw_up_toa_cs",
+   "kind": "map_ann",
+   "stem": "sw_up_toa_cs_map_ann"
+  }
+ ],
+ "tauu": [
+  {
+   "var": "tauu",
+   "kind": "timeseries",
+   "stem": "tauu_timeseries"
+  },
+  {
+   "var": "tauu",
+   "kind": "map_ann",
+   "stem": "tauu_map_ann"
+  }
+ ],
+ "tauv": [
+  {
+   "var": "tauv",
+   "kind": "timeseries",
+   "stem": "tauv_timeseries"
+  },
+  {
+   "var": "tauv",
+   "kind": "map_ann",
+   "stem": "tauv_map_ann"
+  }
+ ],
+ "uas": [
+  {
+   "var": "uas",
+   "kind": "timeseries",
+   "stem": "uas_timeseries"
+  },
+  {
+   "var": "uas",
+   "kind": "map_ann",
+   "stem": "uas_map_ann"
+  }
+ ],
+ "v_press": [
+  {
+   "var": "v_press",
+   "kind": "timeseries",
+   "stem": "v_press_L36_timeseries",
+   "level": "850 hPa"
+  },
+  {
+   "var": "v_press",
+   "kind": "timeseries",
+   "stem": "v_press_L20_timeseries",
+   "level": "50 hPa"
+  },
+  {
+   "var": "v_press",
+   "kind": "zonal",
+   "stem": "v_press_zonal_ann"
+  }
+ ],
+ "vas": [
+  {
+   "var": "vas",
+   "kind": "timeseries",
+   "stem": "vas_timeseries"
+  },
+  {
+   "var": "vas",
+   "kind": "map_ann",
+   "stem": "vas_map_ann"
+  }
+ ]
+}

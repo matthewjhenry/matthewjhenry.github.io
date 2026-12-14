@@ -1,0 +1,579 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="robots" content="noindex, nofollow">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>UKESM1.1 GeoMIP G6 simulations: figures</title>
+<link rel="stylesheet" href="https://unpkg.com/purecss@2.0.6/build/pure-min.css">
+<link rel="stylesheet" href="https://unpkg.com/purecss@2.0.6/build/grids-responsive-min.css">
+<style>
+ body { font-family: -apple-system, "Segoe UI", Helvetica, Arial, sans-serif; color:#222; }
+ main { max-width: 1400px; margin: auto; padding: 0 1em 3em; }
+ h1 { font-weight: 400; margin-bottom: .2em; }
+ h2 { font-weight: 400; border-bottom: 1px solid #ddd; margin-top: 1.6em; }
+ h3 { font-weight: 400; font-size: 105%; margin: .6em 0 .1em; }
+ .intro { max-width: 850px; line-height: 1.45; }
+ .card { padding: .5em; }
+ .card img { width: 100%; height: auto; border: 1px solid #eee; }
+ .dl a { font-size: 85%; color: #555; margin-right: .6em; }
+ nav.toc a { margin-right: 1em; white-space: nowrap; }
+ .note { font-size: 85%; color:#666; }
+ table.exp { border-collapse: collapse; font-size: 90%; }
+ table.exp td, table.exp th { padding: 2px 8px; border-bottom: 1px solid #eee; text-align:left; }
+</style>
+</head>
+<body><main>
+<p><a href="/">&larr; matthewjhenry.github.io</a></p>
+<h1>UKESM1.1 GeoMIP G6 simulations</h1>
+<div class="intro">
+<p>Figures from UKESM1.1 simulations for the Geoengineering Model Intercomparison
+Project (GeoMIP) G6 experiments. The G6-1.5K experiments follow SSP2-4.5 greenhouse-gas
+emissions but hold global-mean temperature at the SSP2-4.5 2020-39 level using
+stratospheric aerosol injection at 30&deg;N/S (SAI), high-latitude low-altitude injection
+(HiLLA) or marine cloud brightening (MCB). G6-0.5K-SAI targets a temperature 1&nbsp;K lower.
+The raw data are at
+<a href="https://gws-access.jasmin.ac.uk/public/macloud/">gws-access.jasmin.ac.uk/public/macloud</a>
+(see its README for the simulation genealogy and caveats).</p>
+<p>Timeseries show annual, area-weighted global means (ensemble mean line, member range
+shaded). Maps compare 2065-84 ensemble means: the first panels show SSP2-4.5 itself, then
+each G6 experiment minus its SSP2-4.5 baseline (with heterogeneous chemistry for SAI and
+HiLLA, without for MCB). For 3D fields, maps are replaced by latitude&ndash;height
+zonal-mean sections. Each figure links to PNG, SVG and the plotted data.</p>
+<p class="note">The data may contain errors; use with caution. Not every variable exists for
+every experiment or member, and the number of members (n) is given in each panel.
+Code: <a href="https://github.com/matthewjhenry/g6-data">https://github.com/matthewjhenry/g6-data</a>. Last built 2026-12-14.</p>
+<details><summary>Simulations</summary>
+<table class="exp"><tr><th>Experiment</th><th>Runs</th></tr>
+<tr><td>Historical</td><td>r2: u-bz502, r3: u-by791, r12: u-bz897</td></tr>
+<tr><td>SSP2-4.5</td><td>r2: u-dp902, r3: u-dp903, r12: u-dp904</td></tr>
+<tr><td>SSP2-4.5 (no het. chem.)</td><td>r2: u-dh561, r3: u-di183, r12: u-di184</td></tr>
+<tr><td>G6-1.5K-SAI</td><td>r2: u-dp583, r3: u-dp690, r12: u-dp691</td></tr>
+<tr><td>G6-1.5K-SAI extension</td><td>a: u-ef325, b: u-ef363, c: u-ef364</td></tr>
+<tr><td>G6-1.5K-SAI termination</td><td>a: u-ed685, b: u-ed781, c: u-ed782</td></tr>
+<tr><td>G6-0.5K-SAI</td><td>r2: u-dz944, r3: u-ea341, r12: u-ea342</td></tr>
+<tr><td>G6-1.5K-HiLLA</td><td>r2: u-ds275, r3: u-ds286, r12: u-ds287</td></tr>
+<tr><td>G6-1.5K-MCB</td><td>r2: r2, r3: r3, r12: r12</td></tr>
+</table></details>
+</div>
+<nav class="toc"><p><a href="#temperature-and-hydrology">Temperature &amp; hydrology</a> <a href="#radiation-and-clouds">Radiation &amp; clouds</a> <a href="#circulation-and-pressure">Circulation &amp; pressure</a> <a href="#aerosol-and-optical-depth">Aerosol &amp; optical depth</a> <a href="#sea-ice-and-ocean-surface">Sea ice &amp; ocean surface</a> <a href="#chemistry-and-emissions">Chemistry &amp; emissions</a> <a href="#3d-temperature-and-humidity">3D temperature &amp; humidity</a></p></nav>
+<h2 id="temperature-and-hydrology">Temperature &amp; hydrology</h2>
+<div class="pure-g">
+<div class="pure-u-1 pure-u-md-1-2 pure-u-lg-1-3"><div class="card">
+<h3>Near-surface air temperature</h3>
+<a href="img/tas_timeseries.png"><img loading="lazy" src="img/tas_timeseries_thumb.png" alt="Near-surface air temperature: Global-mean timeseries"></a>
+<div>Global-mean timeseries</div>
+<div class="dl"><a href="img/tas_timeseries.png">PNG</a><a href="img/tas_timeseries.svg">SVG</a><a href="data/tas_timeseries.csv">CSV</a></div>
+</div></div>
+<div class="pure-u-1 pure-u-md-1-2 pure-u-lg-1-3"><div class="card">
+<h3>Near-surface air temperature</h3>
+<a href="img/tas_map_ann.png"><img loading="lazy" src="img/tas_map_ann_thumb.png" alt="Near-surface air temperature: 2065-84 change maps, annual"></a>
+<div>2065-84 change maps, annual</div>
+<div class="dl"><a href="img/tas_map_ann.png">PNG</a><a href="img/tas_map_ann.svg">SVG</a><a href="data/tas_map_ann.nc">NC</a></div>
+</div></div>
+<div class="pure-u-1 pure-u-md-1-2 pure-u-lg-1-3"><div class="card">
+<h3>Near-surface air temperature</h3>
+<a href="img/tas_map_DJF.png"><img loading="lazy" src="img/tas_map_DJF_thumb.png" alt="Near-surface air temperature: 2065-84 change maps, DJF"></a>
+<div>2065-84 change maps, DJF</div>
+<div class="dl"><a href="img/tas_map_DJF.png">PNG</a><a href="img/tas_map_DJF.svg">SVG</a><a href="data/tas_map_DJF.nc">NC</a></div>
+</div></div>
+<div class="pure-u-1 pure-u-md-1-2 pure-u-lg-1-3"><div class="card">
+<h3>Near-surface air temperature</h3>
+<a href="img/tas_map_JJA.png"><img loading="lazy" src="img/tas_map_JJA_thumb.png" alt="Near-surface air temperature: 2065-84 change maps, JJA"></a>
+<div>2065-84 change maps, JJA</div>
+<div class="dl"><a href="img/tas_map_JJA.png">PNG</a><a href="img/tas_map_JJA.svg">SVG</a><a href="data/tas_map_JJA.nc">NC</a></div>
+</div></div>
+<div class="pure-u-1 pure-u-md-1-2 pure-u-lg-1-3"><div class="card">
+<h3>Precipitation</h3>
+<a href="img/pr_timeseries.png"><img loading="lazy" src="img/pr_timeseries_thumb.png" alt="Precipitation: Global-mean timeseries"></a>
+<div>Global-mean timeseries</div>
+<div class="dl"><a href="img/pr_timeseries.png">PNG</a><a href="img/pr_timeseries.svg">SVG</a><a href="data/pr_timeseries.csv">CSV</a></div>
+</div></div>
+<div class="pure-u-1 pure-u-md-1-2 pure-u-lg-1-3"><div class="card">
+<h3>Precipitation</h3>
+<a href="img/pr_map_ann.png"><img loading="lazy" src="img/pr_map_ann_thumb.png" alt="Precipitation: 2065-84 change maps, annual"></a>
+<div>2065-84 change maps, annual</div>
+<div class="dl"><a href="img/pr_map_ann.png">PNG</a><a href="img/pr_map_ann.svg">SVG</a><a href="data/pr_map_ann.nc">NC</a></div>
+</div></div>
+<div class="pure-u-1 pure-u-md-1-2 pure-u-lg-1-3"><div class="card">
+<h3>Precipitation</h3>
+<a href="img/pr_map_DJF.png"><img loading="lazy" src="img/pr_map_DJF_thumb.png" alt="Precipitation: 2065-84 change maps, DJF"></a>
+<div>2065-84 change maps, DJF</div>
+<div class="dl"><a href="img/pr_map_DJF.png">PNG</a><a href="img/pr_map_DJF.svg">SVG</a><a href="data/pr_map_DJF.nc">NC</a></div>
+</div></div>
+<div class="pure-u-1 pure-u-md-1-2 pure-u-lg-1-3"><div class="card">
+<h3>Precipitation</h3>
+<a href="img/pr_map_JJA.png"><img loading="lazy" src="img/pr_map_JJA_thumb.png" alt="Precipitation: 2065-84 change maps, JJA"></a>
+<div>2065-84 change maps, JJA</div>
+<div class="dl"><a href="img/pr_map_JJA.png">PNG</a><a href="img/pr_map_JJA.svg">SVG</a><a href="data/pr_map_JJA.nc">NC</a></div>
+</div></div>
+<div class="pure-u-1 pure-u-md-1-2 pure-u-lg-1-3"><div class="card">
+<h3>Surface latent heat flux</h3>
+<a href="img/evap_timeseries.png"><img loading="lazy" src="img/evap_timeseries_thumb.png" alt="Surface latent heat flux: Global-mean timeseries"></a>
+<div>Global-mean timeseries</div>
+<div class="dl"><a href="img/evap_timeseries.png">PNG</a><a href="img/evap_timeseries.svg">SVG</a><a href="data/evap_timeseries.csv">CSV</a></div>
+</div></div>
+<div class="pure-u-1 pure-u-md-1-2 pure-u-lg-1-3"><div class="card">
+<h3>Surface latent heat flux</h3>
+<a href="img/evap_map_ann.png"><img loading="lazy" src="img/evap_map_ann_thumb.png" alt="Surface latent heat flux: 2065-84 change maps, annual"></a>
+<div>2065-84 change maps, annual</div>
+<div class="dl"><a href="img/evap_map_ann.png">PNG</a><a href="img/evap_map_ann.svg">SVG</a><a href="data/evap_map_ann.nc">NC</a></div>
+</div></div>
+<div class="pure-u-1 pure-u-md-1-2 pure-u-lg-1-3"><div class="card">
+<h3>Near-surface specific humidity</h3>
+<a href="img/huss_timeseries.png"><img loading="lazy" src="img/huss_timeseries_thumb.png" alt="Near-surface specific humidity: Global-mean timeseries"></a>
+<div>Global-mean timeseries</div>
+<div class="dl"><a href="img/huss_timeseries.png">PNG</a><a href="img/huss_timeseries.svg">SVG</a><a href="data/huss_timeseries.csv">CSV</a></div>
+</div></div>
+<div class="pure-u-1 pure-u-md-1-2 pure-u-lg-1-3"><div class="card">
+<h3>Near-surface specific humidity</h3>
+<a href="img/huss_map_ann.png"><img loading="lazy" src="img/huss_map_ann_thumb.png" alt="Near-surface specific humidity: 2065-84 change maps, annual"></a>
+<div>2065-84 change maps, annual</div>
+<div class="dl"><a href="img/huss_map_ann.png">PNG</a><a href="img/huss_map_ann.svg">SVG</a><a href="data/huss_map_ann.nc">NC</a></div>
+</div></div>
+<div class="pure-u-1 pure-u-md-1-2 pure-u-lg-1-3"><div class="card">
+<h3>Near-surface relative humidity</h3>
+<a href="img/hurs_timeseries.png"><img loading="lazy" src="img/hurs_timeseries_thumb.png" alt="Near-surface relative humidity: Global-mean timeseries"></a>
+<div>Global-mean timeseries</div>
+<div class="dl"><a href="img/hurs_timeseries.png">PNG</a><a href="img/hurs_timeseries.svg">SVG</a><a href="data/hurs_timeseries.csv">CSV</a></div>
+</div></div>
+<div class="pure-u-1 pure-u-md-1-2 pure-u-lg-1-3"><div class="card">
+<h3>Near-surface relative humidity</h3>
+<a href="img/hurs_map_ann.png"><img loading="lazy" src="img/hurs_map_ann_thumb.png" alt="Near-surface relative humidity: 2065-84 change maps, annual"></a>
+<div>2065-84 change maps, annual</div>
+<div class="dl"><a href="img/hurs_map_ann.png">PNG</a><a href="img/hurs_map_ann.svg">SVG</a><a href="data/hurs_map_ann.nc">NC</a></div>
+</div></div>
+</div>
+<h2 id="radiation-and-clouds">Radiation &amp; clouds</h2>
+<div class="pure-g">
+<div class="pure-u-1 pure-u-md-1-2 pure-u-lg-1-3"><div class="card">
+<h3>TOA outgoing shortwave</h3>
+<a href="img/sw_up_toa_timeseries.png"><img loading="lazy" src="img/sw_up_toa_timeseries_thumb.png" alt="TOA outgoing shortwave: Global-mean timeseries"></a>
+<div>Global-mean timeseries</div>
+<div class="dl"><a href="img/sw_up_toa_timeseries.png">PNG</a><a href="img/sw_up_toa_timeseries.svg">SVG</a><a href="data/sw_up_toa_timeseries.csv">CSV</a></div>
+</div></div>
+<div class="pure-u-1 pure-u-md-1-2 pure-u-lg-1-3"><div class="card">
+<h3>TOA outgoing shortwave</h3>
+<a href="img/sw_up_toa_map_ann.png"><img loading="lazy" src="img/sw_up_toa_map_ann_thumb.png" alt="TOA outgoing shortwave: 2065-84 change maps, annual"></a>
+<div>2065-84 change maps, annual</div>
+<div class="dl"><a href="img/sw_up_toa_map_ann.png">PNG</a><a href="img/sw_up_toa_map_ann.svg">SVG</a><a href="data/sw_up_toa_map_ann.nc">NC</a></div>
+</div></div>
+<div class="pure-u-1 pure-u-md-1-2 pure-u-lg-1-3"><div class="card">
+<h3>TOA outgoing shortwave (clear sky)</h3>
+<a href="img/sw_up_toa_cs_timeseries.png"><img loading="lazy" src="img/sw_up_toa_cs_timeseries_thumb.png" alt="TOA outgoing shortwave (clear sky): Global-mean timeseries"></a>
+<div>Global-mean timeseries</div>
+<div class="dl"><a href="img/sw_up_toa_cs_timeseries.png">PNG</a><a href="img/sw_up_toa_cs_timeseries.svg">SVG</a><a href="data/sw_up_toa_cs_timeseries.csv">CSV</a></div>
+</div></div>
+<div class="pure-u-1 pure-u-md-1-2 pure-u-lg-1-3"><div class="card">
+<h3>TOA outgoing shortwave (clear sky)</h3>
+<a href="img/sw_up_toa_cs_map_ann.png"><img loading="lazy" src="img/sw_up_toa_cs_map_ann_thumb.png" alt="TOA outgoing shortwave (clear sky): 2065-84 change maps, annual"></a>
+<div>2065-84 change maps, annual</div>
+<div class="dl"><a href="img/sw_up_toa_cs_map_ann.png">PNG</a><a href="img/sw_up_toa_cs_map_ann.svg">SVG</a><a href="data/sw_up_toa_cs_map_ann.nc">NC</a></div>
+</div></div>
+<div class="pure-u-1 pure-u-md-1-2 pure-u-lg-1-3"><div class="card">
+<h3>TOA outgoing longwave</h3>
+<a href="img/olr_timeseries.png"><img loading="lazy" src="img/olr_timeseries_thumb.png" alt="TOA outgoing longwave: Global-mean timeseries"></a>
+<div>Global-mean timeseries</div>
+<div class="dl"><a href="img/olr_timeseries.png">PNG</a><a href="img/olr_timeseries.svg">SVG</a><a href="data/olr_timeseries.csv">CSV</a></div>
+</div></div>
+<div class="pure-u-1 pure-u-md-1-2 pure-u-lg-1-3"><div class="card">
+<h3>TOA outgoing longwave</h3>
+<a href="img/olr_map_ann.png"><img loading="lazy" src="img/olr_map_ann_thumb.png" alt="TOA outgoing longwave: 2065-84 change maps, annual"></a>
+<div>2065-84 change maps, annual</div>
+<div class="dl"><a href="img/olr_map_ann.png">PNG</a><a href="img/olr_map_ann.svg">SVG</a><a href="data/olr_map_ann.nc">NC</a></div>
+</div></div>
+<div class="pure-u-1 pure-u-md-1-2 pure-u-lg-1-3"><div class="card">
+<h3>TOA outgoing longwave (clear sky)</h3>
+<a href="img/olr_cs_timeseries.png"><img loading="lazy" src="img/olr_cs_timeseries_thumb.png" alt="TOA outgoing longwave (clear sky): Global-mean timeseries"></a>
+<div>Global-mean timeseries</div>
+<div class="dl"><a href="img/olr_cs_timeseries.png">PNG</a><a href="img/olr_cs_timeseries.svg">SVG</a><a href="data/olr_cs_timeseries.csv">CSV</a></div>
+</div></div>
+<div class="pure-u-1 pure-u-md-1-2 pure-u-lg-1-3"><div class="card">
+<h3>TOA outgoing longwave (clear sky)</h3>
+<a href="img/olr_cs_map_ann.png"><img loading="lazy" src="img/olr_cs_map_ann_thumb.png" alt="TOA outgoing longwave (clear sky): 2065-84 change maps, annual"></a>
+<div>2065-84 change maps, annual</div>
+<div class="dl"><a href="img/olr_cs_map_ann.png">PNG</a><a href="img/olr_cs_map_ann.svg">SVG</a><a href="data/olr_cs_map_ann.nc">NC</a></div>
+</div></div>
+<div class="pure-u-1 pure-u-md-1-2 pure-u-lg-1-3"><div class="card">
+<h3>Surface downwelling shortwave</h3>
+<a href="img/rsds_timeseries.png"><img loading="lazy" src="img/rsds_timeseries_thumb.png" alt="Surface downwelling shortwave: Global-mean timeseries"></a>
+<div>Global-mean timeseries</div>
+<div class="dl"><a href="img/rsds_timeseries.png">PNG</a><a href="img/rsds_timeseries.svg">SVG</a><a href="data/rsds_timeseries.csv">CSV</a></div>
+</div></div>
+<div class="pure-u-1 pure-u-md-1-2 pure-u-lg-1-3"><div class="card">
+<h3>Surface downwelling shortwave (clear sky)</h3>
+<a href="img/sw_dn_surf_cs_timeseries.png"><img loading="lazy" src="img/sw_dn_surf_cs_timeseries_thumb.png" alt="Surface downwelling shortwave (clear sky): Global-mean timeseries"></a>
+<div>Global-mean timeseries</div>
+<div class="dl"><a href="img/sw_dn_surf_cs_timeseries.png">PNG</a><a href="img/sw_dn_surf_cs_timeseries.svg">SVG</a><a href="data/sw_dn_surf_cs_timeseries.csv">CSV</a></div>
+</div></div>
+<div class="pure-u-1 pure-u-md-1-2 pure-u-lg-1-3"><div class="card">
+<h3>Surface downwelling shortwave (clear sky)</h3>
+<a href="img/sw_dn_surf_cs_map_ann.png"><img loading="lazy" src="img/sw_dn_surf_cs_map_ann_thumb.png" alt="Surface downwelling shortwave (clear sky): 2065-84 change maps, annual"></a>
+<div>2065-84 change maps, annual</div>
+<div class="dl"><a href="img/sw_dn_surf_cs_map_ann.png">PNG</a><a href="img/sw_dn_surf_cs_map_ann.svg">SVG</a><a href="data/sw_dn_surf_cs_map_ann.nc">NC</a></div>
+</div></div>
+<div class="pure-u-1 pure-u-md-1-2 pure-u-lg-1-3"><div class="card">
+<h3>Surface net downward shortwave</h3>
+<a href="img/sw_dnnet_surf_timeseries.png"><img loading="lazy" src="img/sw_dnnet_surf_timeseries_thumb.png" alt="Surface net downward shortwave: Global-mean timeseries"></a>
+<div>Global-mean timeseries</div>
+<div class="dl"><a href="img/sw_dnnet_surf_timeseries.png">PNG</a><a href="img/sw_dnnet_surf_timeseries.svg">SVG</a><a href="data/sw_dnnet_surf_timeseries.csv">CSV</a></div>
+</div></div>
+<div class="pure-u-1 pure-u-md-1-2 pure-u-lg-1-3"><div class="card">
+<h3>Surface net downward shortwave</h3>
+<a href="img/sw_dnnet_surf_map_ann.png"><img loading="lazy" src="img/sw_dnnet_surf_map_ann_thumb.png" alt="Surface net downward shortwave: 2065-84 change maps, annual"></a>
+<div>2065-84 change maps, annual</div>
+<div class="dl"><a href="img/sw_dnnet_surf_map_ann.png">PNG</a><a href="img/sw_dnnet_surf_map_ann.svg">SVG</a><a href="data/sw_dnnet_surf_map_ann.nc">NC</a></div>
+</div></div>
+<div class="pure-u-1 pure-u-md-1-2 pure-u-lg-1-3"><div class="card">
+<h3>Surface upwelling shortwave (clear sky)</h3>
+<a href="img/sw_up_surf_cs_timeseries.png"><img loading="lazy" src="img/sw_up_surf_cs_timeseries_thumb.png" alt="Surface upwelling shortwave (clear sky): Global-mean timeseries"></a>
+<div>Global-mean timeseries</div>
+<div class="dl"><a href="img/sw_up_surf_cs_timeseries.png">PNG</a><a href="img/sw_up_surf_cs_timeseries.svg">SVG</a><a href="data/sw_up_surf_cs_timeseries.csv">CSV</a></div>
+</div></div>
+<div class="pure-u-1 pure-u-md-1-2 pure-u-lg-1-3"><div class="card">
+<h3>Surface upwelling shortwave (clear sky)</h3>
+<a href="img/sw_up_surf_cs_map_ann.png"><img loading="lazy" src="img/sw_up_surf_cs_map_ann_thumb.png" alt="Surface upwelling shortwave (clear sky): 2065-84 change maps, annual"></a>
+<div>2065-84 change maps, annual</div>
+<div class="dl"><a href="img/sw_up_surf_cs_map_ann.png">PNG</a><a href="img/sw_up_surf_cs_map_ann.svg">SVG</a><a href="data/sw_up_surf_cs_map_ann.nc">NC</a></div>
+</div></div>
+<div class="pure-u-1 pure-u-md-1-2 pure-u-lg-1-3"><div class="card">
+<h3>Surface downwelling longwave</h3>
+<a href="img/rlds_timeseries.png"><img loading="lazy" src="img/rlds_timeseries_thumb.png" alt="Surface downwelling longwave: Global-mean timeseries"></a>
+<div>Global-mean timeseries</div>
+<div class="dl"><a href="img/rlds_timeseries.png">PNG</a><a href="img/rlds_timeseries.svg">SVG</a><a href="data/rlds_timeseries.csv">CSV</a></div>
+</div></div>
+<div class="pure-u-1 pure-u-md-1-2 pure-u-lg-1-3"><div class="card">
+<h3>Total cloud fraction</h3>
+<a href="img/clt_timeseries.png"><img loading="lazy" src="img/clt_timeseries_thumb.png" alt="Total cloud fraction: Global-mean timeseries"></a>
+<div>Global-mean timeseries</div>
+<div class="dl"><a href="img/clt_timeseries.png">PNG</a><a href="img/clt_timeseries.svg">SVG</a><a href="data/clt_timeseries.csv">CSV</a></div>
+</div></div>
+<div class="pure-u-1 pure-u-md-1-2 pure-u-lg-1-3"><div class="card">
+<h3>Total cloud fraction</h3>
+<a href="img/clt_map_ann.png"><img loading="lazy" src="img/clt_map_ann_thumb.png" alt="Total cloud fraction: 2065-84 change maps, annual"></a>
+<div>2065-84 change maps, annual</div>
+<div class="dl"><a href="img/clt_map_ann.png">PNG</a><a href="img/clt_map_ann.svg">SVG</a><a href="data/clt_map_ann.nc">NC</a></div>
+</div></div>
+<div class="pure-u-1 pure-u-md-1-2 pure-u-lg-1-3"><div class="card">
+<h3>Total cloud fraction (CALIPSO simulator)</h3>
+<a href="img/clt_calipso_timeseries.png"><img loading="lazy" src="img/clt_calipso_timeseries_thumb.png" alt="Total cloud fraction (CALIPSO simulator): Global-mean timeseries"></a>
+<div>Global-mean timeseries</div>
+<div class="dl"><a href="img/clt_calipso_timeseries.png">PNG</a><a href="img/clt_calipso_timeseries.svg">SVG</a><a href="data/clt_calipso_timeseries.csv">CSV</a></div>
+</div></div>
+<div class="pure-u-1 pure-u-md-1-2 pure-u-lg-1-3"><div class="card">
+<h3>Total cloud fraction (CALIPSO simulator)</h3>
+<a href="img/clt_calipso_map_ann.png"><img loading="lazy" src="img/clt_calipso_map_ann_thumb.png" alt="Total cloud fraction (CALIPSO simulator): 2065-84 change maps, annual"></a>
+<div>2065-84 change maps, annual</div>
+<div class="dl"><a href="img/clt_calipso_map_ann.png">PNG</a><a href="img/clt_calipso_map_ann.svg">SVG</a><a href="data/clt_calipso_map_ann.nc">NC</a></div>
+</div></div>
+</div>
+<h2 id="circulation-and-pressure">Circulation &amp; pressure</h2>
+<div class="pure-g">
+<div class="pure-u-1 pure-u-md-1-2 pure-u-lg-1-3"><div class="card">
+<h3>Sea-level pressure</h3>
+<a href="img/psl_timeseries.png"><img loading="lazy" src="img/psl_timeseries_thumb.png" alt="Sea-level pressure: Global-mean timeseries"></a>
+<div>Global-mean timeseries</div>
+<div class="dl"><a href="img/psl_timeseries.png">PNG</a><a href="img/psl_timeseries.svg">SVG</a><a href="data/psl_timeseries.csv">CSV</a></div>
+</div></div>
+<div class="pure-u-1 pure-u-md-1-2 pure-u-lg-1-3"><div class="card">
+<h3>Sea-level pressure</h3>
+<a href="img/psl_map_ann.png"><img loading="lazy" src="img/psl_map_ann_thumb.png" alt="Sea-level pressure: 2065-84 change maps, annual"></a>
+<div>2065-84 change maps, annual</div>
+<div class="dl"><a href="img/psl_map_ann.png">PNG</a><a href="img/psl_map_ann.svg">SVG</a><a href="data/psl_map_ann.nc">NC</a></div>
+</div></div>
+<div class="pure-u-1 pure-u-md-1-2 pure-u-lg-1-3"><div class="card">
+<h3>Surface pressure</h3>
+<a href="img/ps_timeseries.png"><img loading="lazy" src="img/ps_timeseries_thumb.png" alt="Surface pressure: Global-mean timeseries"></a>
+<div>Global-mean timeseries</div>
+<div class="dl"><a href="img/ps_timeseries.png">PNG</a><a href="img/ps_timeseries.svg">SVG</a><a href="data/ps_timeseries.csv">CSV</a></div>
+</div></div>
+<div class="pure-u-1 pure-u-md-1-2 pure-u-lg-1-3"><div class="card">
+<h3>Surface pressure</h3>
+<a href="img/ps_map_ann.png"><img loading="lazy" src="img/ps_map_ann_thumb.png" alt="Surface pressure: 2065-84 change maps, annual"></a>
+<div>2065-84 change maps, annual</div>
+<div class="dl"><a href="img/ps_map_ann.png">PNG</a><a href="img/ps_map_ann.svg">SVG</a><a href="data/ps_map_ann.nc">NC</a></div>
+</div></div>
+<div class="pure-u-1 pure-u-md-1-2 pure-u-lg-1-3"><div class="card">
+<h3>Near-surface eastward wind</h3>
+<a href="img/uas_timeseries.png"><img loading="lazy" src="img/uas_timeseries_thumb.png" alt="Near-surface eastward wind: Global-mean timeseries"></a>
+<div>Global-mean timeseries</div>
+<div class="dl"><a href="img/uas_timeseries.png">PNG</a><a href="img/uas_timeseries.svg">SVG</a><a href="data/uas_timeseries.csv">CSV</a></div>
+</div></div>
+<div class="pure-u-1 pure-u-md-1-2 pure-u-lg-1-3"><div class="card">
+<h3>Near-surface eastward wind</h3>
+<a href="img/uas_map_ann.png"><img loading="lazy" src="img/uas_map_ann_thumb.png" alt="Near-surface eastward wind: 2065-84 change maps, annual"></a>
+<div>2065-84 change maps, annual</div>
+<div class="dl"><a href="img/uas_map_ann.png">PNG</a><a href="img/uas_map_ann.svg">SVG</a><a href="data/uas_map_ann.nc">NC</a></div>
+</div></div>
+<div class="pure-u-1 pure-u-md-1-2 pure-u-lg-1-3"><div class="card">
+<h3>Near-surface northward wind</h3>
+<a href="img/vas_timeseries.png"><img loading="lazy" src="img/vas_timeseries_thumb.png" alt="Near-surface northward wind: Global-mean timeseries"></a>
+<div>Global-mean timeseries</div>
+<div class="dl"><a href="img/vas_timeseries.png">PNG</a><a href="img/vas_timeseries.svg">SVG</a><a href="data/vas_timeseries.csv">CSV</a></div>
+</div></div>
+<div class="pure-u-1 pure-u-md-1-2 pure-u-lg-1-3"><div class="card">
+<h3>Near-surface northward wind</h3>
+<a href="img/vas_map_ann.png"><img loading="lazy" src="img/vas_map_ann_thumb.png" alt="Near-surface northward wind: 2065-84 change maps, annual"></a>
+<div>2065-84 change maps, annual</div>
+<div class="dl"><a href="img/vas_map_ann.png">PNG</a><a href="img/vas_map_ann.svg">SVG</a><a href="data/vas_map_ann.nc">NC</a></div>
+</div></div>
+<div class="pure-u-1 pure-u-md-1-2 pure-u-lg-1-3"><div class="card">
+<h3>Surface eastward wind stress</h3>
+<a href="img/tauu_timeseries.png"><img loading="lazy" src="img/tauu_timeseries_thumb.png" alt="Surface eastward wind stress: Global-mean timeseries"></a>
+<div>Global-mean timeseries</div>
+<div class="dl"><a href="img/tauu_timeseries.png">PNG</a><a href="img/tauu_timeseries.svg">SVG</a><a href="data/tauu_timeseries.csv">CSV</a></div>
+</div></div>
+<div class="pure-u-1 pure-u-md-1-2 pure-u-lg-1-3"><div class="card">
+<h3>Surface eastward wind stress</h3>
+<a href="img/tauu_map_ann.png"><img loading="lazy" src="img/tauu_map_ann_thumb.png" alt="Surface eastward wind stress: 2065-84 change maps, annual"></a>
+<div>2065-84 change maps, annual</div>
+<div class="dl"><a href="img/tauu_map_ann.png">PNG</a><a href="img/tauu_map_ann.svg">SVG</a><a href="data/tauu_map_ann.nc">NC</a></div>
+</div></div>
+<div class="pure-u-1 pure-u-md-1-2 pure-u-lg-1-3"><div class="card">
+<h3>Surface northward wind stress</h3>
+<a href="img/tauv_timeseries.png"><img loading="lazy" src="img/tauv_timeseries_thumb.png" alt="Surface northward wind stress: Global-mean timeseries"></a>
+<div>Global-mean timeseries</div>
+<div class="dl"><a href="img/tauv_timeseries.png">PNG</a><a href="img/tauv_timeseries.svg">SVG</a><a href="data/tauv_timeseries.csv">CSV</a></div>
+</div></div>
+<div class="pure-u-1 pure-u-md-1-2 pure-u-lg-1-3"><div class="card">
+<h3>Surface northward wind stress</h3>
+<a href="img/tauv_map_ann.png"><img loading="lazy" src="img/tauv_map_ann_thumb.png" alt="Surface northward wind stress: 2065-84 change maps, annual"></a>
+<div>2065-84 change maps, annual</div>
+<div class="dl"><a href="img/tauv_map_ann.png">PNG</a><a href="img/tauv_map_ann.svg">SVG</a><a href="data/tauv_map_ann.nc">NC</a></div>
+</div></div>
+<div class="pure-u-1 pure-u-md-1-2 pure-u-lg-1-3"><div class="card">
+<h3>Tropopause pressure</h3>
+<a href="img/ptp_timeseries.png"><img loading="lazy" src="img/ptp_timeseries_thumb.png" alt="Tropopause pressure: Global-mean timeseries"></a>
+<div>Global-mean timeseries</div>
+<div class="dl"><a href="img/ptp_timeseries.png">PNG</a><a href="img/ptp_timeseries.svg">SVG</a><a href="data/ptp_timeseries.csv">CSV</a></div>
+</div></div>
+<div class="pure-u-1 pure-u-md-1-2 pure-u-lg-1-3"><div class="card">
+<h3>Tropopause pressure</h3>
+<a href="img/ptp_map_ann.png"><img loading="lazy" src="img/ptp_map_ann_thumb.png" alt="Tropopause pressure: 2065-84 change maps, annual"></a>
+<div>2065-84 change maps, annual</div>
+<div class="dl"><a href="img/ptp_map_ann.png">PNG</a><a href="img/ptp_map_ann.svg">SVG</a><a href="data/ptp_map_ann.nc">NC</a></div>
+</div></div>
+<div class="pure-u-1 pure-u-md-1-2 pure-u-lg-1-3"><div class="card">
+<h3>Northward wind (pressure levels)</h3>
+<a href="img/v_press_L36_timeseries.png"><img loading="lazy" src="img/v_press_L36_timeseries_thumb.png" alt="Northward wind (pressure levels): Global-mean timeseries at 850 hPa"></a>
+<div>Global-mean timeseries at 850 hPa</div>
+<div class="dl"><a href="img/v_press_L36_timeseries.png">PNG</a><a href="img/v_press_L36_timeseries.svg">SVG</a><a href="data/v_press_L36_timeseries.csv">CSV</a></div>
+</div></div>
+<div class="pure-u-1 pure-u-md-1-2 pure-u-lg-1-3"><div class="card">
+<h3>Northward wind (pressure levels)</h3>
+<a href="img/v_press_L20_timeseries.png"><img loading="lazy" src="img/v_press_L20_timeseries_thumb.png" alt="Northward wind (pressure levels): Global-mean timeseries at 50 hPa"></a>
+<div>Global-mean timeseries at 50 hPa</div>
+<div class="dl"><a href="img/v_press_L20_timeseries.png">PNG</a><a href="img/v_press_L20_timeseries.svg">SVG</a><a href="data/v_press_L20_timeseries.csv">CSV</a></div>
+</div></div>
+<div class="pure-u-1 pure-u-md-1-2 pure-u-lg-1-3"><div class="card">
+<h3>Northward wind (pressure levels)</h3>
+<a href="img/v_press_zonal_ann.png"><img loading="lazy" src="img/v_press_zonal_ann_thumb.png" alt="Northward wind (pressure levels): 2065-84 zonal-mean cross-sections"></a>
+<div>2065-84 zonal-mean cross-sections</div>
+<div class="dl"><a href="img/v_press_zonal_ann.png">PNG</a><a href="img/v_press_zonal_ann.svg">SVG</a><a href="data/v_press_zonal_ann.nc">NC</a></div>
+</div></div>
+</div>
+<h2 id="aerosol-and-optical-depth">Aerosol &amp; optical depth</h2>
+<div class="pure-g">
+<div class="pure-u-1 pure-u-md-1-2 pure-u-lg-1-3"><div class="card">
+<h3>AOD 550 nm</h3>
+<a href="img/od_acc_timeseries.png"><img loading="lazy" src="img/od_acc_timeseries_thumb.png" alt="AOD 550 nm: Global-mean timeseries"></a>
+<div>Global-mean timeseries</div>
+<div class="dl"><a href="img/od_acc_timeseries.png">PNG</a><a href="img/od_acc_timeseries.svg">SVG</a><a href="data/od_acc_timeseries.csv">CSV</a></div>
+</div></div>
+<div class="pure-u-1 pure-u-md-1-2 pure-u-lg-1-3"><div class="card">
+<h3>AOD 550 nm</h3>
+<a href="img/od_acc_map_ann.png"><img loading="lazy" src="img/od_acc_map_ann_thumb.png" alt="AOD 550 nm: 2065-84 change maps, annual"></a>
+<div>2065-84 change maps, annual</div>
+<div class="dl"><a href="img/od_acc_map_ann.png">PNG</a><a href="img/od_acc_map_ann.svg">SVG</a><a href="data/od_acc_map_ann.nc">NC</a></div>
+</div></div>
+<div class="pure-u-1 pure-u-md-1-2 pure-u-lg-1-3"><div class="card">
+<h3>AOD 550 nm</h3>
+<a href="img/od_ait_timeseries.png"><img loading="lazy" src="img/od_ait_timeseries_thumb.png" alt="AOD 550 nm: Global-mean timeseries"></a>
+<div>Global-mean timeseries</div>
+<div class="dl"><a href="img/od_ait_timeseries.png">PNG</a><a href="img/od_ait_timeseries.svg">SVG</a><a href="data/od_ait_timeseries.csv">CSV</a></div>
+</div></div>
+<div class="pure-u-1 pure-u-md-1-2 pure-u-lg-1-3"><div class="card">
+<h3>AOD 550 nm</h3>
+<a href="img/od_ait_map_ann.png"><img loading="lazy" src="img/od_ait_map_ann_thumb.png" alt="AOD 550 nm: 2065-84 change maps, annual"></a>
+<div>2065-84 change maps, annual</div>
+<div class="dl"><a href="img/od_ait_map_ann.png">PNG</a><a href="img/od_ait_map_ann.svg">SVG</a><a href="data/od_ait_map_ann.nc">NC</a></div>
+</div></div>
+<div class="pure-u-1 pure-u-md-1-2 pure-u-lg-1-3"><div class="card">
+<h3>AOD 550 nm</h3>
+<a href="img/od_coarse_timeseries.png"><img loading="lazy" src="img/od_coarse_timeseries_thumb.png" alt="AOD 550 nm: Global-mean timeseries"></a>
+<div>Global-mean timeseries</div>
+<div class="dl"><a href="img/od_coarse_timeseries.png">PNG</a><a href="img/od_coarse_timeseries.svg">SVG</a><a href="data/od_coarse_timeseries.csv">CSV</a></div>
+</div></div>
+<div class="pure-u-1 pure-u-md-1-2 pure-u-lg-1-3"><div class="card">
+<h3>AOD 550 nm</h3>
+<a href="img/od_ait_insol_timeseries.png"><img loading="lazy" src="img/od_ait_insol_timeseries_thumb.png" alt="AOD 550 nm: Global-mean timeseries"></a>
+<div>Global-mean timeseries</div>
+<div class="dl"><a href="img/od_ait_insol_timeseries.png">PNG</a><a href="img/od_ait_insol_timeseries.svg">SVG</a><a href="data/od_ait_insol_timeseries.csv">CSV</a></div>
+</div></div>
+<div class="pure-u-1 pure-u-md-1-2 pure-u-lg-1-3"><div class="card">
+<h3>AOD 550 nm</h3>
+<a href="img/od_ait_insol_map_ann.png"><img loading="lazy" src="img/od_ait_insol_map_ann_thumb.png" alt="AOD 550 nm: 2065-84 change maps, annual"></a>
+<div>2065-84 change maps, annual</div>
+<div class="dl"><a href="img/od_ait_insol_map_ann.png">PNG</a><a href="img/od_ait_insol_map_ann.svg">SVG</a><a href="data/od_ait_insol_map_ann.nc">NC</a></div>
+</div></div>
+<div class="pure-u-1 pure-u-md-1-2 pure-u-lg-1-3"><div class="card">
+<h3>AOD 550 nm</h3>
+<a href="img/od_dust_timeseries.png"><img loading="lazy" src="img/od_dust_timeseries_thumb.png" alt="AOD 550 nm: Global-mean timeseries"></a>
+<div>Global-mean timeseries</div>
+<div class="dl"><a href="img/od_dust_timeseries.png">PNG</a><a href="img/od_dust_timeseries.svg">SVG</a><a href="data/od_dust_timeseries.csv">CSV</a></div>
+</div></div>
+<div class="pure-u-1 pure-u-md-1-2 pure-u-lg-1-3"><div class="card">
+<h3>AOD 550 nm</h3>
+<a href="img/od_dust_map_ann.png"><img loading="lazy" src="img/od_dust_map_ann_thumb.png" alt="AOD 550 nm: 2065-84 change maps, annual"></a>
+<div>2065-84 change maps, annual</div>
+<div class="dl"><a href="img/od_dust_map_ann.png">PNG</a><a href="img/od_dust_map_ann.svg">SVG</a><a href="data/od_dust_map_ann.nc">NC</a></div>
+</div></div>
+<div class="pure-u-1 pure-u-md-1-2 pure-u-lg-1-3"><div class="card">
+<h3>Stratospheric AOD 550 nm</h3>
+<a href="img/strataod1_timeseries.png"><img loading="lazy" src="img/strataod1_timeseries_thumb.png" alt="Stratospheric AOD 550 nm: Global-mean timeseries"></a>
+<div>Global-mean timeseries</div>
+<div class="dl"><a href="img/strataod1_timeseries.png">PNG</a><a href="img/strataod1_timeseries.svg">SVG</a><a href="data/strataod1_timeseries.csv">CSV</a></div>
+</div></div>
+<div class="pure-u-1 pure-u-md-1-2 pure-u-lg-1-3"><div class="card">
+<h3>Stratospheric AOD 550 nm</h3>
+<a href="img/strataod1_map_ann.png"><img loading="lazy" src="img/strataod1_map_ann_thumb.png" alt="Stratospheric AOD 550 nm: 2065-84 change maps, annual"></a>
+<div>2065-84 change maps, annual</div>
+<div class="dl"><a href="img/strataod1_map_ann.png">PNG</a><a href="img/strataod1_map_ann.svg">SVG</a><a href="data/strataod1_map_ann.nc">NC</a></div>
+</div></div>
+<div class="pure-u-1 pure-u-md-1-2 pure-u-lg-1-3"><div class="card">
+<h3>Stratospheric AOD 550 nm</h3>
+<a href="img/strataod2_timeseries.png"><img loading="lazy" src="img/strataod2_timeseries_thumb.png" alt="Stratospheric AOD 550 nm: Global-mean timeseries"></a>
+<div>Global-mean timeseries</div>
+<div class="dl"><a href="img/strataod2_timeseries.png">PNG</a><a href="img/strataod2_timeseries.svg">SVG</a><a href="data/strataod2_timeseries.csv">CSV</a></div>
+</div></div>
+<div class="pure-u-1 pure-u-md-1-2 pure-u-lg-1-3"><div class="card">
+<h3>Stratospheric AOD 550 nm</h3>
+<a href="img/strataod2_map_ann.png"><img loading="lazy" src="img/strataod2_map_ann_thumb.png" alt="Stratospheric AOD 550 nm: 2065-84 change maps, annual"></a>
+<div>2065-84 change maps, annual</div>
+<div class="dl"><a href="img/strataod2_map_ann.png">PNG</a><a href="img/strataod2_map_ann.svg">SVG</a><a href="data/strataod2_map_ann.nc">NC</a></div>
+</div></div>
+<div class="pure-u-1 pure-u-md-1-2 pure-u-lg-1-3"><div class="card">
+<h3>Stratospheric AOD 550 nm</h3>
+<a href="img/strataod3_timeseries.png"><img loading="lazy" src="img/strataod3_timeseries_thumb.png" alt="Stratospheric AOD 550 nm: Global-mean timeseries"></a>
+<div>Global-mean timeseries</div>
+<div class="dl"><a href="img/strataod3_timeseries.png">PNG</a><a href="img/strataod3_timeseries.svg">SVG</a><a href="data/strataod3_timeseries.csv">CSV</a></div>
+</div></div>
+<div class="pure-u-1 pure-u-md-1-2 pure-u-lg-1-3"><div class="card">
+<h3>Stratospheric AOD 550 nm</h3>
+<a href="img/strataod3_map_ann.png"><img loading="lazy" src="img/strataod3_map_ann_thumb.png" alt="Stratospheric AOD 550 nm: 2065-84 change maps, annual"></a>
+<div>2065-84 change maps, annual</div>
+<div class="dl"><a href="img/strataod3_map_ann.png">PNG</a><a href="img/strataod3_map_ann.svg">SVG</a><a href="data/strataod3_map_ann.nc">NC</a></div>
+</div></div>
+<div class="pure-u-1 pure-u-md-1-2 pure-u-lg-1-3"><div class="card">
+<h3>Stratospheric AOD 550 nm</h3>
+<a href="img/strataod4_timeseries.png"><img loading="lazy" src="img/strataod4_timeseries_thumb.png" alt="Stratospheric AOD 550 nm: Global-mean timeseries"></a>
+<div>Global-mean timeseries</div>
+<div class="dl"><a href="img/strataod4_timeseries.png">PNG</a><a href="img/strataod4_timeseries.svg">SVG</a><a href="data/strataod4_timeseries.csv">CSV</a></div>
+</div></div>
+<div class="pure-u-1 pure-u-md-1-2 pure-u-lg-1-3"><div class="card">
+<h3>Stratospheric AOD 550 nm</h3>
+<a href="img/strataod4_map_ann.png"><img loading="lazy" src="img/strataod4_map_ann_thumb.png" alt="Stratospheric AOD 550 nm: 2065-84 change maps, annual"></a>
+<div>2065-84 change maps, annual</div>
+<div class="dl"><a href="img/strataod4_map_ann.png">PNG</a><a href="img/strataod4_map_ann.svg">SVG</a><a href="data/strataod4_map_ann.nc">NC</a></div>
+</div></div>
+<div class="pure-u-1 pure-u-md-1-2 pure-u-lg-1-3"><div class="card">
+<h3>Aerosol extinction 550 nm (CLASSIC aerosol)</h3>
+<a href="img/aer_ext_class_L10_timeseries.png"><img loading="lazy" src="img/aer_ext_class_L10_timeseries_thumb.png" alt="Aerosol extinction 550 nm (CLASSIC aerosol): Global-mean timeseries at 1.0 km"></a>
+<div>Global-mean timeseries at 1.0 km</div>
+<div class="dl"><a href="img/aer_ext_class_L10_timeseries.png">PNG</a><a href="img/aer_ext_class_L10_timeseries.svg">SVG</a><a href="data/aer_ext_class_L10_timeseries.csv">CSV</a></div>
+</div></div>
+<div class="pure-u-1 pure-u-md-1-2 pure-u-lg-1-3"><div class="card">
+<h3>Aerosol extinction 550 nm (CLASSIC aerosol)</h3>
+<a href="img/aer_ext_class_zonal_ann.png"><img loading="lazy" src="img/aer_ext_class_zonal_ann_thumb.png" alt="Aerosol extinction 550 nm (CLASSIC aerosol): 2065-84 zonal-mean cross-sections"></a>
+<div>2065-84 zonal-mean cross-sections</div>
+<div class="dl"><a href="img/aer_ext_class_zonal_ann.png">PNG</a><a href="img/aer_ext_class_zonal_ann.svg">SVG</a><a href="data/aer_ext_class_zonal_ann.nc">NC</a></div>
+</div></div>
+</div>
+<h2 id="sea-ice-and-ocean-surface">Sea ice &amp; ocean surface</h2>
+<div class="pure-g">
+<div class="pure-u-1 pure-u-md-1-2 pure-u-lg-1-3"><div class="card">
+<h3>Sea-ice area fraction</h3>
+<a href="img/siconca_timeseries.png"><img loading="lazy" src="img/siconca_timeseries_thumb.png" alt="Sea-ice area fraction: Global-mean timeseries"></a>
+<div>Global-mean timeseries</div>
+<div class="dl"><a href="img/siconca_timeseries.png">PNG</a><a href="img/siconca_timeseries.svg">SVG</a><a href="data/siconca_timeseries.csv">CSV</a></div>
+</div></div>
+<div class="pure-u-1 pure-u-md-1-2 pure-u-lg-1-3"><div class="card">
+<h3>Sea-ice area fraction</h3>
+<a href="img/siconca_polar_ann.png"><img loading="lazy" src="img/siconca_polar_ann_thumb.png" alt="Sea-ice area fraction: 2065-84 polar change maps, annual"></a>
+<div>2065-84 polar change maps, annual</div>
+<div class="dl"><a href="img/siconca_polar_ann.png">PNG</a><a href="img/siconca_polar_ann.svg">SVG</a><a href="data/siconca_polar_ann.nc">NC</a></div>
+</div></div>
+<div class="pure-u-1 pure-u-md-1-2 pure-u-lg-1-3"><div class="card">
+<h3>Sea surface temperature</h3>
+<a href="img/sst_timeseries.png"><img loading="lazy" src="img/sst_timeseries_thumb.png" alt="Sea surface temperature: Global-mean timeseries"></a>
+<div>Global-mean timeseries</div>
+<div class="dl"><a href="img/sst_timeseries.png">PNG</a><a href="img/sst_timeseries.svg">SVG</a><a href="data/sst_timeseries.csv">CSV</a></div>
+</div></div>
+<div class="pure-u-1 pure-u-md-1-2 pure-u-lg-1-3"><div class="card">
+<h3>Sea surface temperature</h3>
+<a href="img/sst_map_ann.png"><img loading="lazy" src="img/sst_map_ann_thumb.png" alt="Sea surface temperature: 2065-84 change maps, annual"></a>
+<div>2065-84 change maps, annual</div>
+<div class="dl"><a href="img/sst_map_ann.png">PNG</a><a href="img/sst_map_ann.svg">SVG</a><a href="data/sst_map_ann.nc">NC</a></div>
+</div></div>
+</div>
+<h2 id="chemistry-and-emissions">Chemistry &amp; emissions</h2>
+<div class="pure-g">
+<div class="pure-u-1 pure-u-md-1-2 pure-u-lg-1-3"><div class="card">
+<h3>Ozone</h3>
+<a href="img/o3_L59_timeseries.png"><img loading="lazy" src="img/o3_L59_timeseries_thumb.png" alt="Ozone: Global-mean timeseries at 25.2 km"></a>
+<div>Global-mean timeseries at 25.2 km</div>
+<div class="dl"><a href="img/o3_L59_timeseries.png">PNG</a><a href="img/o3_L59_timeseries.svg">SVG</a><a href="data/o3_L59_timeseries.csv">CSV</a></div>
+</div></div>
+<div class="pure-u-1 pure-u-md-1-2 pure-u-lg-1-3"><div class="card">
+<h3>Ozone</h3>
+<a href="img/o3_L10_timeseries.png"><img loading="lazy" src="img/o3_L10_timeseries_thumb.png" alt="Ozone: Global-mean timeseries at 1.0 km"></a>
+<div>Global-mean timeseries at 1.0 km</div>
+<div class="dl"><a href="img/o3_L10_timeseries.png">PNG</a><a href="img/o3_L10_timeseries.svg">SVG</a><a href="data/o3_L10_timeseries.csv">CSV</a></div>
+</div></div>
+<div class="pure-u-1 pure-u-md-1-2 pure-u-lg-1-3"><div class="card">
+<h3>Isoprene emission</h3>
+<a href="img/emiisop_timeseries.png"><img loading="lazy" src="img/emiisop_timeseries_thumb.png" alt="Isoprene emission: Global-mean timeseries"></a>
+<div>Global-mean timeseries</div>
+<div class="dl"><a href="img/emiisop_timeseries.png">PNG</a><a href="img/emiisop_timeseries.svg">SVG</a><a href="data/emiisop_timeseries.csv">CSV</a></div>
+</div></div>
+<div class="pure-u-1 pure-u-md-1-2 pure-u-lg-1-3"><div class="card">
+<h3>Isoprene emission</h3>
+<a href="img/emiisop_map_ann.png"><img loading="lazy" src="img/emiisop_map_ann_thumb.png" alt="Isoprene emission: 2065-84 change maps, annual"></a>
+<div>2065-84 change maps, annual</div>
+<div class="dl"><a href="img/emiisop_map_ann.png">PNG</a><a href="img/emiisop_map_ann.svg">SVG</a><a href="data/emiisop_map_ann.nc">NC</a></div>
+</div></div>
+<div class="pure-u-1 pure-u-md-1-2 pure-u-lg-1-3"><div class="card">
+<h3>Monoterpene emission</h3>
+<a href="img/emiterp_timeseries.png"><img loading="lazy" src="img/emiterp_timeseries_thumb.png" alt="Monoterpene emission: Global-mean timeseries"></a>
+<div>Global-mean timeseries</div>
+<div class="dl"><a href="img/emiterp_timeseries.png">PNG</a><a href="img/emiterp_timeseries.svg">SVG</a><a href="data/emiterp_timeseries.csv">CSV</a></div>
+</div></div>
+<div class="pure-u-1 pure-u-md-1-2 pure-u-lg-1-3"><div class="card">
+<h3>Monoterpene emission</h3>
+<a href="img/emiterp_map_ann.png"><img loading="lazy" src="img/emiterp_map_ann_thumb.png" alt="Monoterpene emission: 2065-84 change maps, annual"></a>
+<div>2065-84 change maps, annual</div>
+<div class="dl"><a href="img/emiterp_map_ann.png">PNG</a><a href="img/emiterp_map_ann.svg">SVG</a><a href="data/emiterp_map_ann.nc">NC</a></div>
+</div></div>
+</div>
+<h2 id="3d-temperature-and-humidity">3D temperature &amp; humidity</h2>
+<div class="pure-g">
+<div class="pure-u-1 pure-u-md-1-2 pure-u-lg-1-3"><div class="card">
+<h3>Air temperature (pressure levels)</h3>
+<a href="img/ta_L14_timeseries.png"><img loading="lazy" src="img/ta_L14_timeseries_thumb.png" alt="Air temperature (pressure levels): Global-mean timeseries at 850 hPa"></a>
+<div>Global-mean timeseries at 850 hPa</div>
+<div class="dl"><a href="img/ta_L14_timeseries.png">PNG</a><a href="img/ta_L14_timeseries.svg">SVG</a><a href="data/ta_L14_timeseries.csv">CSV</a></div>
+</div></div>
+<div class="pure-u-1 pure-u-md-1-2 pure-u-lg-1-3"><div class="card">
+<h3>Air temperature (pressure levels)</h3>
+<a href="img/ta_L3_timeseries.png"><img loading="lazy" src="img/ta_L3_timeseries_thumb.png" alt="Air temperature (pressure levels): Global-mean timeseries at 50 hPa"></a>
+<div>Global-mean timeseries at 50 hPa</div>
+<div class="dl"><a href="img/ta_L3_timeseries.png">PNG</a><a href="img/ta_L3_timeseries.svg">SVG</a><a href="data/ta_L3_timeseries.csv">CSV</a></div>
+</div></div>
+<div class="pure-u-1 pure-u-md-1-2 pure-u-lg-1-3"><div class="card">
+<h3>Air temperature (pressure levels)</h3>
+<a href="img/ta_zonal_ann.png"><img loading="lazy" src="img/ta_zonal_ann_thumb.png" alt="Air temperature (pressure levels): 2065-84 zonal-mean cross-sections"></a>
+<div>2065-84 zonal-mean cross-sections</div>
+<div class="dl"><a href="img/ta_zonal_ann.png">PNG</a><a href="img/ta_zonal_ann.svg">SVG</a><a href="data/ta_zonal_ann.nc">NC</a></div>
+</div></div>
+</div>
+</main></body></html>
