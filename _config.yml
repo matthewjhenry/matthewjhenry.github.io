@@ -243,11 +243,6 @@ defaults:
       layout: talk
       author_profile: true
       share: true
-  # unlisted G6 figures preview: keep out of sitemap.xml
-  - scope:
-      path: "g6-preview-6878a2b1df"
-    values:
-      sitemap: false
 
 # Sass/SCSS
 sass:
